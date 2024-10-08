@@ -7,6 +7,7 @@ Comparative Assessment of YOLOv5 and YOLOv7 for Bubble Detection and Segmentatio
 Bubble detection and segmentation in fluid systems is essential for numerous industrial domains such as fluid dynamics, chemical engineering and pharmaceutical manufacturing. This study presents a comparative assessment of two state-of-the-art deep learning architectures, YOLOv5 and YOLOv7, for the job of detecting and segmenting bubbles in intricate fluid flows. YOLO (You Only Look Once) architectures have shown promising efficiency and real-time performance capabilities in object detection and segmentation, YOLOv5, an evolution of the YOLO architecture presents improvements in both speed and accuracy. YOLOv7, a recent iteration, developed upon the strength of YOLOv5 with additional advancements in detection capabilities. We evaluate both models using a dataset of bubble images generated from experimental fluid flow scenarios. The findings of our comparative study reveal insights into the powers and limitations of YOLOv5 [1], and YOLOv7 for bubble detection and segmentation tasks. The YOLOv7 and YOLOv5 models exhibit competitive performance by consistently surpassing the mAP@50-95 values of 0.84 for box and 0.73 for mask segmentation. High precision values of 0.98 and above are obtained for bounding box detection and 0.97 for mask segmentation. Similarly, high recall values of 0.97 for box and 0.96 for mask are obtained. Based on qualitative and quantitative analysis, this study highlights differences in their detection, segmentation accuracy, and computational requirements. Finally, the study emphasizes on the trade-offs between accuracy and efficiency in deploying YOLOv5 and YOLOv7 models for bubble detection and segmentation tasks, based on the appropriateness of each model for different real-world fluid dynamics applications.
 
 ## Visuals
+The figure presents a qualitative comparison of the detection and segmentation capabilities of YOLOv7, YOLOv7x, and YOLOv5 models (s, m, and x) [1], on a test dataset containing images with small bubbles. The first column displays the raw images. The subsequent columns show the results obtained using YOLOv7, YOLOv7x, YOLOv5s, YOLOv5m, and YOLOv5x, respectively.
 ## Installation
 ## Usage
 ## Dataset Preparation
@@ -23,7 +24,7 @@ I am eternally greatful to Thomas Echterhof, Moritz Eickhoff, and Christian Wupp
 For open source projects, say how it is licensed.
 
 ## References
-[1] https://git.rwth-aachen.de/sharma1/yolov5_bubble
+[1] https://git.rwth-aachen.de/sharma1/yolov5_bubble.
 
 [] Haas, Tim and Schubert, Christian and Eickhoff, Moritz and Pfeifer, Herbert. BubCNN: Bubble detection using Faster RCNN and shape regression network.     Chemical Engineering Science, 2020.
 [] G. Jocher, et al., ultralytics/yolov5: v6.0 - YOLOv5n ‘Nano’ models, Roboflow integration, TensorFlow export, OpenCV DNN support, https://doi.org/10.5281/ zenodo.5563715, Oct. 2, https://github.com/ultralytics/yolov5

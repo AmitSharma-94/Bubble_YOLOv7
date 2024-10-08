@@ -17,9 +17,10 @@ It is imperative to get oneself familiar with Ultralytics YOLOv5 Docs [2] for fu
 After successful installation of the above GitHub repository at your local system, follow the command file for training, validation, testing of the YOLOv7 segementation models.
 
 ## Dataset Preparation
-The overview working flow of the generating automatic labeling process using the Segment Anything (SA) model [4]. Once the images and corresponding labels were generated using SAM model, Roboflow [5], was used to manually correct the mislabeled bubbles and finally create an appropriate custom dataset for training the PyTorch-based YOLOv5 and YOLOv7 models for instance segmentation. The entire workflow of ascertainment of the custom dataset [6] is shown in the figure below:
+The overview working flow of the generating automatic labeling process using the Segment Anything (SA) model [4]. Once the images and corresponding labels were generated using SAM model, Roboflow [5], was used to manually correct the mislabeled bubbles and finally create an appropriate custom dataset for training the PyTorch-based YOLOv5 and YOLOv7 models for instance segmentation. The entire workflow of ascertainment of the custom dataset [6], is shown in the figure below:
 ![alt text](yolo_dataset.png)
 ## Training Setup
+In this study, YOLOv7 experiment deploys Python 3.8.10 and PyTorch 2.3.1+cu118 framework. It trains and tests on a system with an AMD EPYC 776364-bit CPU @ 2.44GHz with 64GB installed RAM and NVIDIA A40-24Q graphics card with 24GB dedicated GPU memory on Windows 11, with VS Code 1.92.2 as the code editor. The code used for training YOLOv7 model is available from the GitHub: https://github.com/WongKinYiu/yolov7/tree/u7 (U7 branch). The repository contains two instance segmentation models: YOLOv7s (small), and YOLOv7x (large). Specific details about the two models will be mentioned in the upcoming section.
 ## Results
 
 ## Support

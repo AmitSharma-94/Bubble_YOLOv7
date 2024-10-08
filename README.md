@@ -23,6 +23,14 @@ The overview working flow of the generating automatic labeling process using the
 In this study, YOLOv7 experiment deploys Python 3.8.10 and PyTorch 2.3.1+cu118 framework. It trains and tests on a system with an AMD EPYC 776364-bit CPU @ 2.44GHz with 64GB installed RAM and NVIDIA A40-24Q graphics card with 24GB dedicated GPU memory on Windows 11, with VS Code 1.92.2 as the code editor. The code used for training YOLOv7 model is available from the GitHub: https://github.com/WongKinYiu/yolov7/tree/u7 (U7 branch). The repository contains two instance segmentation models: YOLOv7s (small), and YOLOv7x (large). Specific details about the two models will be mentioned in the upcoming section.
 The ascertained results showed that the pre-trained models performed slightly better than the models trained from scratch for all two configurations of YOLOv7 by a margin of 0.8-1.2%. Therefore, it is better to use the pre-trained model configurations, as transfer learning is faster and more efficient although bubbles were not part of the training data in the COCO dataset.
 The table below provides the information regarding model summary for YOLOv5 (s, m, x), and YOLOv7, YOLOv7x pre-trained models.
+
+| Model | Best Epoch | Time (hours) | Layers | Parameters | GFLOPs |
+|---|---|---|---|---|---|
+| YOLOv5s-seg.pt | 264 | 7.65 | 165 | 7.39 | 25.7 |
+| YOLOv5m-seg.pt | 258 | 10.11 | 220 | 21.65 | 69.8 |
+| YOLOv5x-seg.pt | 271 | 17.88 | 330 | 88.24 | 264 |
+| YOLOv7-seg.pt | 268 | 26.16 | 417 | 37.86 | 142.6|
+| YOLOv7x-seg.pt | 282 | 30.37 | 481 | 72.33 | 229.7|
 ## Results
 
 ## Support

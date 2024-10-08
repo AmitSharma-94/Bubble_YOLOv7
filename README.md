@@ -17,7 +17,7 @@ It is imperative to get oneself familiar with Ultralytics YOLOv5 Docs [2] for fu
 After successful installation of the above GitHub repository at your local system, follow the command file for training, validation, testing of the YOLOv7 segementation models.
 
 ## Dataset Preparation
-The overview working flow of the generating automatic labeling process using the Segment Anything (SA) model [4]. Once the images and corresponding labels were generated using SAM model, Roboflow [5], was used to manually correct the mislabeled bubbles and finally create an appropriate custom dataset for training the PyTorch-based YOLOv5 and YOLOv7 models for instance segmentation. The entire workflow of ascertainment of the custom dataset is shown in the figure below:
+The overview working flow of the generating automatic labeling process using the Segment Anything (SA) model [4]. Once the images and corresponding labels were generated using SAM model, Roboflow [5], was used to manually correct the mislabeled bubbles and finally create an appropriate custom dataset for training the PyTorch-based YOLOv5 and YOLOv7 models for instance segmentation. The entire workflow of ascertainment of the custom dataset [6] is shown in the figure below:
 ![alt text](yolo_dataset.png)
 ## Training Setup
 ## Results
@@ -37,6 +37,7 @@ For open source projects, say how it is licensed.
 [3] https://github.com/WongKinYiu/yolov7/tree/u7.
 [4] Kirillov, Alexander & Mintun, Eric & Ravi, Nikhila & Mao, Hanzi & Rolland, Chloe & Gustafson, Laura & Xiao, Tete & Whitehead, Spencer & Berg, Alexander & Lo, Wan-Yen & Dollár, Piotr & Girshick, Ross. (2023). Segment Anything. https://github.com/facebookresearch/segment-anything.
 [5] Dwyer, B., Nelson, J. (2022), Solawetz, J., et. al. Roboflow (Version 1.0) [Software]. Available from https://roboflow.com. computer vision.
+[6] https://www.preprints.org/manuscript/202408.1050/v1
 [] Haas, Tim and Schubert, Christian and Eickhoff, Moritz and Pfeifer, Herbert. BubCNN: Bubble detection using Faster RCNN and shape regression network.     Chemical Engineering Science, 2020.
 
 

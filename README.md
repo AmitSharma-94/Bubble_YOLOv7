@@ -9,7 +9,9 @@ Bubble detection and segmentation in fluid systems is essential for numerous ind
 ## Visuals
 The figure presents a qualitative comparison of the detection and segmentation capabilities of YOLOv7, YOLOv7x, and YOLOv5 models (s, m, and x) [1], on a test dataset containing images with small bubbles. The first column displays the raw images. The subsequent columns show the results obtained using YOLOv5s, YOLOv5m, YOLOv5x, YOLOv7, and YOLOv7x respectively.
 ![alt text](pred.png)
+
 ## Installation
+It is imperative to get oneself familiar with Ultralytics YOLOv5 Docs [2] for full documentation on training, testing and deployment. The YOLOv7 segmentation models were trained for the bubble dataset using GitHub repository [3]. 
 ## Usage
 ## Dataset Preparation
 ## Training Setup
@@ -26,8 +28,9 @@ For open source projects, say how it is licensed.
 
 ## References
 [1] https://git.rwth-aachen.de/sharma1/yolov5_bubble.
-
+[2] G. Jocher, et al., ultralytics/yolov5: v6.0 - YOLOv5n ‘Nano’ models, Roboflow integration, TensorFlow export, OpenCV DNN support, https://doi.org/10.5281/ zenodo.5563715, Oct. 2, https://github.com/ultralytics/yolov5.
+[3] https://github.com/WongKinYiu/yolov7/tree/u7.
 [] Haas, Tim and Schubert, Christian and Eickhoff, Moritz and Pfeifer, Herbert. BubCNN: Bubble detection using Faster RCNN and shape regression network.     Chemical Engineering Science, 2020.
-[] G. Jocher, et al., ultralytics/yolov5: v6.0 - YOLOv5n ‘Nano’ models, Roboflow integration, TensorFlow export, OpenCV DNN support, https://doi.org/10.5281/ zenodo.5563715, Oct. 2, https://github.com/ultralytics/yolov5
+
 [] Kirillov, Alexander & Mintun, Eric & Ravi, Nikhila & Mao, Hanzi & Rolland, Chloe & Gustafson, Laura & Xiao, Tete & Whitehead, Spencer & Berg, Alexander & Lo, Wan-Yen & Dollár, Piotr & Girshick, Ross. (2023). Segment Anything. https://github.com/facebookresearch/segment-anything
 [] Dwyer, B., Nelson, J. (2022), Solawetz, J., et. al. Roboflow (Version 1.0) [Software]. Available from https://roboflow.com. computer vision.

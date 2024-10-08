@@ -8,6 +8,7 @@ Bubble detection and segmentation in fluid systems is essential for numerous ind
 
 ## Visuals
 The figure presents a qualitative comparison of the detection and segmentation capabilities of YOLOv7, YOLOv7x, and YOLOv5 models (s, m, and x) [1], on a test dataset containing images with small bubbles. The first column displays the raw images. The subsequent columns show the results obtained using YOLOv7, YOLOv7x, YOLOv5s, YOLOv5m, and YOLOv5x, respectively.
+![alt text](pred.png)
 ## Installation
 ## Usage
 ## Dataset Preparation

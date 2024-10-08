@@ -36,7 +36,7 @@ The table below provides the information regarding model summary for YOLOv5 (s, 
 YOLOv5, and YOLOv7 models training result, the above figure shows the qualitative results for training and validation losses (Y-axis) for the YOLOv5 (s, m, x), YOLOv7, and YOLOv7x pre-trained models for 300 epochs (X-axis), during training all models achieved the best training results before 300 epochs. 
 
 ## Results
-YOLOv5 and YOLOv7 models evaluation on the test dataset, the table shows the quantitative results for Precision, Recall, mAP50, and mAP50-95 for both bounding box and mask for the YOLOv5 (s, m, x), and YOLOv7 models.
+YOLOv5 [6], and YOLOv7 models evaluation on the test dataset, the table shows the quantitative results for Precision, Recall, mAP50, and mAP50-95 for both bounding box and mask for the YOLOv5 (s, m, x), and YOLOv7 models.
 
 | Model          | Box_Precision | Box_Recall | Box_mAP50 | Box_mAP50-95 | Mask_Precision | Mask_Recall | Mask_mAP50 | Mask_mAP50-95 |
 | -------------- | -------------- | ---------- | ---------- | -------------- | -------------- | ---------- | ---------- | -------------- |
@@ -62,7 +62,7 @@ For open source projects, say how it is licensed.
 [4] Kirillov, Alexander & Mintun, Eric & Ravi, Nikhila & Mao, Hanzi & Rolland, Chloe & Gustafson, Laura & Xiao, Tete & Whitehead, Spencer & Berg, Alexander & Lo, Wan-Yen & Dollár, Piotr & Girshick, Ross. (2023). Segment Anything. https://github.com/facebookresearch/segment-anything.
 [5] Dwyer, B., Nelson, J. (2022), Solawetz, J., et. al. Roboflow (Version 1.0) [Software]. Available from https://roboflow.com. computer vision.
 [6] https://www.preprints.org/manuscript/202408.1050/v1
-[] Haas, Tim and Schubert, Christian and Eickhoff, Moritz and Pfeifer, Herbert. BubCNN: Bubble detection using Faster RCNN and shape regression network.     Chemical Engineering Science, 2020.
+
 
 
 

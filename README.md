@@ -11,9 +11,14 @@ The figure presents a qualitative comparison of the detection and segmentation c
 ![alt text](pred.png)
 
 ## Installation
-It is imperative to get oneself familiar with Ultralytics YOLOv5 Docs [2] for full documentation on training, testing and deployment. The YOLOv7 segmentation models were trained for the bubble dataset using GitHub repository [3]. 
+It is imperative to get oneself familiar with Ultralytics YOLOv5 Docs [2] for full documentation on training, testing and deployment. The YOLOv7 segmentation models were trained for the bubble dataset using GitHub repository [3]. Refer to the link for installation of specific library and packagaes.
+
 ## Usage
+After successful installation of the above GitHub repository at your local system, follow the command file for training, validation, testing of the YOLOv7 segementation models.
+
 ## Dataset Preparation
+The overview working flow of the generating automatic labeling process using the Segment Anything (SA) model [4]. Once the images and corresponding labels were generated using SAM model, Roboflow [5], was used to manually correct the mislabeled bubbles and finally create an appropriate custom dataset for training the PyTorch-based YOLOv5 and YOLOv7 models for instance segmentation. The entire workflow of ascertainment of the custom dataset is shown in the figure below:
+![alt text](yolo_dataset.png)
 ## Training Setup
 ## Results
 
@@ -30,7 +35,9 @@ For open source projects, say how it is licensed.
 [1] https://git.rwth-aachen.de/sharma1/yolov5_bubble.
 [2] G. Jocher, et al., ultralytics/yolov5: v6.0 - YOLOv5n ‘Nano’ models, Roboflow integration, TensorFlow export, OpenCV DNN support, https://doi.org/10.5281/ zenodo.5563715, Oct. 2, https://github.com/ultralytics/yolov5.
 [3] https://github.com/WongKinYiu/yolov7/tree/u7.
+[4] Kirillov, Alexander & Mintun, Eric & Ravi, Nikhila & Mao, Hanzi & Rolland, Chloe & Gustafson, Laura & Xiao, Tete & Whitehead, Spencer & Berg, Alexander & Lo, Wan-Yen & Dollár, Piotr & Girshick, Ross. (2023). Segment Anything. https://github.com/facebookresearch/segment-anything.
+[5] Dwyer, B., Nelson, J. (2022), Solawetz, J., et. al. Roboflow (Version 1.0) [Software]. Available from https://roboflow.com. computer vision.
 [] Haas, Tim and Schubert, Christian and Eickhoff, Moritz and Pfeifer, Herbert. BubCNN: Bubble detection using Faster RCNN and shape regression network.     Chemical Engineering Science, 2020.
 
-[] Kirillov, Alexander & Mintun, Eric & Ravi, Nikhila & Mao, Hanzi & Rolland, Chloe & Gustafson, Laura & Xiao, Tete & Whitehead, Spencer & Berg, Alexander & Lo, Wan-Yen & Dollár, Piotr & Girshick, Ross. (2023). Segment Anything. https://github.com/facebookresearch/segment-anything
-[] Dwyer, B., Nelson, J. (2022), Solawetz, J., et. al. Roboflow (Version 1.0) [Software]. Available from https://roboflow.com. computer vision.
+
+

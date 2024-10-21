@@ -26,9 +26,9 @@ The table below provides the information regarding model summary for YOLOv5 (s, 
 
 | Model | Best Epoch | Time (hours) | Layers | Parameters | GFLOPs |
 |---|---|---|---|---|---|
-| YOLOv5s-seg.pt | 264 | 7.65 | 165 | 7.39 | 25.7 |
-| YOLOv5m-seg.pt | 258 | 10.11 | 220 | 21.65 | 69.8 |
-| YOLOv5x-seg.pt | 271 | 17.88 | 330 | 88.24 | 264 |
+| YOLOv5s-seg.pt [1] | 264 | 7.65 | 165 | 7.39 | 25.7 |
+| YOLOv5m-seg.pt [1] | 258 | 10.11 | 220 | 21.65 | 69.8 |
+| YOLOv5x-seg.pt [1] | 271 | 17.88 | 330 | 88.24 | 264 |
 | YOLOv7-seg.pt | 268 | 26.16 | 417 | 37.86 | 142.6|
 | YOLOv7x-seg.pt | 282 | 30.37 | 481 | 72.33 | 229.7|
 
@@ -40,9 +40,9 @@ YOLOv5 [6], and YOLOv7 models evaluation on the test dataset, the table shows th
 
 | Model          | Box_Precision | Box_Recall | Box_mAP50 | Box_mAP50-95 | Mask_Precision | Mask_Recall | Mask_mAP50 | Mask_mAP50-95 |
 | -------------- | -------------- | ---------- | ---------- | -------------- | -------------- | ---------- | ---------- | -------------- |
-| YOLOv5s-seg.pt |           0.986 |        0.973 |       0.988 |          0.848 |            0.976 |         0.962 |        0.98  |           0.738 |
-| YOLOv5m-seg.pt |           0.987 |        0.977 |       0.989 |          0.856 |            0.977 |         0.963 |        0.982 |           0.742 |
-| YOLOv5x-seg.pt |           0.986 |        0.979 |       0.989 |          0.856 |            0.978 |         0.967 |        0.982 |           0.743 |
+| YOLOv5s-seg.pt [1] |           0.986 |        0.973 |       0.988 |          0.848 |            0.976 |         0.962 |        0.98  |           0.738 |
+| YOLOv5m-seg.pt [1] |           0.987 |        0.977 |       0.989 |          0.856 |            0.977 |         0.963 |        0.982 |           0.742 |
+| YOLOv5x-seg.pt [1] |           0.986 |        0.979 |       0.989 |          0.856 |            0.978 |         0.967 |        0.982 |           0.743 |
 | YOLOv7-seg.pt |           0.988 |        0.978 |       0.989 |          0.852 |            0.976 |         0.971 |        0.983 |           0.750 |
 | YOLOv7x-seg.pt |           0.985 |        0.981 |       0.988 |          0.851 |            0.977 |         0.969 |        0.983 |           0.746 |
 

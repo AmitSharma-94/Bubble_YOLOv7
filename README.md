@@ -46,13 +46,13 @@ YOLOv5 [6], and YOLOv7 models evaluation on the test dataset, the table shows th
 | YOLOv7-seg.pt |           0.988 |        0.978 |       0.989 |          0.852 |            0.976 |         0.971 |        0.983 |           0.750 |
 | YOLOv7x-seg.pt |           0.985 |        0.981 |       0.988 |          0.851 |            0.977 |         0.969 |        0.983 |           0.746 |
 
-## Support
-For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
+%## Support
+%For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
 
-## Authors and acknowledgment
+%## Authors and acknowledgment
 I am eternally greatful to Thomas Echterhof, Moritz Eickhoff, and Christian Wuppermann at Department for Industrial Furnace & Heat Engineering, RWTH Aachen University, for their constant support and review of the scientific work for this project. Special acknowledgement to Lilly Schulte for helping with setup of this GitLab repository.
 
-## License
+%## License
 For open source projects, say how it is licensed.
 
 ## References
